@@ -4,37 +4,37 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 "Este proyecto busca proporcionar una solución de red que permita a la familia Pérez navegar en disneyplus.com utilizando sus dispositivos personales, conectados a una red configurada en Cisco Packet Tracer."
 
 ## Elementos de la Red 
-* **PC (PC-PT):**
+**PC (PC-PT):**
 
-* * Función: Dispositivo final que se conecta a la red y accede a Internet.
+ * Función: Dispositivo final que se conecta a la red y accede a Internet.
 
-* * Conexión: Cableada al enrutador inalámbrico.
+ * Conexión: Cableada al enrutador inalámbrico.
 
-* * Configuración: Asignación automática de IP mediante DHCP.
+ * Configuración: Asignación automática de IP mediante DHCP.
 
-Enrutador Inalámbrico (WRT300N):
+**Enrutador Inalámbrico (WRT300N):**
 
-Función: Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
+* Función: Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
 
-Configuración: DHCP habilitado para distribuir direcciones IP automáticamente.
+* Configuración: DHCP habilitado para distribuir direcciones IP automáticamente.
 
-Protocolo utilizado: TCP/IP.
+* Protocolo utilizado: TCP/IP.
 
-Módem por Cable (Cable-Modem-PT):
+**Módem por Cable (Cable-Modem-PT):**
 
-Función: Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).
+* Función: Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).******
 
-Conexión: Conectado al enrutador y a la nube de Internet.
+* Conexión: Conectado al enrutador y a la nube de Internet.******
 
-Cloud-PT (Nube de Internet):
+* Cloud-PT (Nube de Internet):******
 
-Función: Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
+* Función: Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
 
-Servidor (Server-PT):
+**Servidor (Server-PT):**
 
-Función: Simula un servidor web que aloja DisneyPlus.
+* Función: Simula un servidor web que aloja DisneyPlus.
 
-Configuración: Asignación de dirección IP estática, configuración de servicios web.
+* Configuración: Asignación de dirección IP estática, configuración de servicios web.
 
 ## Tipos de Redes
 
