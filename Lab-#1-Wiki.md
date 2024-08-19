@@ -10,7 +10,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
  * **Conexión:** El computador esta conectado por medio de cable ethernet al enrutador inalámbrico para tener acceso a internet.
 
- * **Configuración:** La asignación de las ips al computador son estáticas y no por DHCP, esto lo hicimos para tener un mejor manejo de las mismas y evitar errores que evitaran la conexión del PC al servidor.
+ * **Configuración:** La asignación de las ips al computador se hicieron por DHCP.
 
 ### Enrutador Inalámbrico (WRT300N):
 
@@ -34,17 +34,17 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * **Función:** Simula un servidor web que aloja DisneyPlus.
 
-* **Configuración:** Asignación de dirección IP estática, configuración de servicios web.
+* **Configuración:** Se le asigno las ip de forma estatica y se configuro el servicio DNS para hostear la pagina de Disney plus.
 
 ## Tipos de Redes
 
 ### Red de Área Local (LAN):
 
-* **Descripción:** La LAN conecta los dispositivos de la familia Pérez dentro del hogar, utilizando tanto conexiones cableadas como inalámbricas.
+* **Descripción:** El diseño de la red SOHO que hicimos para la casa de la familia Perez es una red LAN que se conecta por medio de internet al servidor creando una red WAN.
 
 * **Protocolo:** TCP/IP, DHCP para la asignación de IP.
 
-* **LAN y WLAN:** Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
+* **LAN y WLAN:** La red LAN en nuestra red es un simple diseño SOHO que tiene un router inalámbrico, un computador conectado por cable ethernet y un portátil conectado inalámbricamente, este es un diseño simple que asemeja muchas redes LAN domesticas en cualquier casa. La red WAN como tal ya incluye el servidor y como este por medio de internet puede llegar a dar los servicios de la pagina de Disney plus a cualquier casa, creando así esta red cliente-servidor.
 
 * **WAN:** Explicación de la Red de Área Amplia y su relevancia para la solución.
 
