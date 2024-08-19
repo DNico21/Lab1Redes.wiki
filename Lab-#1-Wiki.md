@@ -4,13 +4,13 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 "Este proyecto busca proporcionar una solución de red que permita a la familia Pérez navegar en disneyplus.com utilizando sus dispositivos personales, conectados a una red configurada en Cisco Packet Tracer."
 
 ## Elementos de la Red 
-PC (PC-PT):
+* **PC (PC-PT):**
 
-Función: Dispositivo final que se conecta a la red y accede a Internet.
+* * Función: Dispositivo final que se conecta a la red y accede a Internet.
 
-Conexión: Cableada al enrutador inalámbrico.
+* * Conexión: Cableada al enrutador inalámbrico.
 
-Configuración: Asignación automática de IP mediante DHCP.
+* * Configuración: Asignación automática de IP mediante DHCP.
 
 Enrutador Inalámbrico (WRT300N):
 
