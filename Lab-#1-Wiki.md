@@ -115,13 +115,11 @@ Los principales problemas que tuvimos fue mas que todo la configuración de ips 
 
 ## Referencias
 
-* "Computer Networking: A Top-Down Approach" de James F. Kurose y Keith W. Ross – Excelente referencia para comprender los principios de las redes.
+* J. F. Kurose y K. W. Ross. “Redes de computadores un enfoque descendente kurose, ross.” calameo.com. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://www.calameo.com/read/00080128935b20cf0317f
 * “Topologia estrella”. Clasificacion De Las Redes. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://clasificaciondelasredesblog.wordpress.com/2017/05/09/topologia-estrella/
 * “¿Qué es una red de área extendida (WAN)? - Explicación sobre las redes de área extendida - AWS”. Amazon Web Services, Inc. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://aws.amazon.com/es/what-is/wan/
 
-* "Cisco Networking All-in-One For Dummies" de Edward Tetz – Guía completa para configuraciones en CISCO.
-
-* "¿Qué es una red de área extendida (WAN)? - Explicación sobre las redes de área extendida - AWS. (s. f.). Amazon Web Services, Inc. https://aws.amazon.com/es/what-is/wan/"
+* E. Tetz, Cisco Networking All-in-One for Dummies. Wiley Sons, Inc., John, 2011.
 
 * Recursos en Línea:
 
