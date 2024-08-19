@@ -6,93 +6,93 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 ## Elementos de la Red 
 ### PC (PC-PT):
 
- * Función: Dispositivo final que se conecta a la red y accede a Internet.
+ * **Función:** Dispositivo final que se conecta a la red y accede a Internet.
 
- * Conexión: Cableada al enrutador inalámbrico.
+ * **Conexión:** Cableada al enrutador inalámbrico.
 
- * Configuración: Asignación automática de IP mediante DHCP.
+ * **Configuración:** Asignación automática de IP mediante DHCP.
 
 ### Enrutador Inalámbrico (WRT300N):
 
-* Función: Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
+* **Función:** Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
 
-* Configuración: DHCP habilitado para distribuir direcciones IP automáticamente.
+* **Configuración:** DHCP habilitado para distribuir direcciones IP automáticamente.
 
-* Protocolo utilizado: TCP/IP.
+* **Protocolo utilizado:** TCP/IP.
 
 ### Módem por Cable (Cable-Modem-PT):
 
-* Función: Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).******
+* **Función:** Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).******
 
-* Conexión: Conectado al enrutador y a la nube de Internet.******
+* **Conexión:** Conectado al enrutador y a la nube de Internet.******
 
-* Cloud-PT (Nube de Internet):******
+### Cloud-PT (Nube de Internet):
 
-* Función: Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
+* **Función:** Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
 
 ### Servidor (Server-PT):
 
-* Función: Simula un servidor web que aloja DisneyPlus.
+* **Función:** Simula un servidor web que aloja DisneyPlus.
 
-* Configuración: Asignación de dirección IP estática, configuración de servicios web.
+* **Configuración:** Asignación de dirección IP estática, configuración de servicios web.
 
 ## Tipos de Redes
 
 ### Red de Área Local (LAN):
 
-* Descripción: La LAN conecta los dispositivos de la familia Pérez dentro del hogar, utilizando tanto conexiones cableadas como inalámbricas.
+* **Descripción:** La LAN conecta los dispositivos de la familia Pérez dentro del hogar, utilizando tanto conexiones cableadas como inalámbricas.
 
-* Protocolo: TCP/IP, DHCP para la asignación de IP.
+* **Protocolo:** TCP/IP, DHCP para la asignación de IP.
 
-* LAN y WLAN: Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
+* **LAN y WLAN:** Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
 
-* WAN: Explicación de la Red de Área Amplia y su relevancia para la solución.
+* **WAN:** Explicación de la Red de Área Amplia y su relevancia para la solución.
 
-* Redes SOHO (Small Office/Home Office): Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
+* **Redes SOHO (Small Office/Home Office):** Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
 
 ### Red de Área Amplia (WAN):
 
-* Descripción: La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
+* **Descripción:** La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
 
 ## Topología de Red
 
 ### Topología Estrella:
 
-* Descripción: La red doméstica sigue una topología de estrella, donde todos los dispositivos se conectan al enrutador como punto central.
+* **Descripción:** La red doméstica sigue una topología de estrella, donde todos los dispositivos se conectan al enrutador como punto central.
 
-* Ventajas: Fácil de implementar, permite una comunicación eficiente y evita la saturación de la red.
+* **Ventajas:** Fácil de implementar, permite una comunicación eficiente y evita la saturación de la red.
 
 ## Arquitecturas y Servicios
 
 ### Arquitectura Cliente-Servidor:
 
-* Descripción: La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido.
+* **Descripción:** La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido.
 
 ### Servicio DNS:
 
-* Descripción: El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web.
+* **Descripción:** El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web.
 
 ### Servicio DHCP:
 
-* Descripción: El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática.
+* **Descripción:** El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática.
 
 ## Protocolos y Modelos
 
 ### Protocolo TCP/IP:
 
-* Descripción: El protocolo TCP/IP se utiliza para garantizar la transmisión fiable de datos entre los dispositivos de la red y el servidor DisneyPlus.
+* **Descripción:** El protocolo TCP/IP se utiliza para garantizar la transmisión fiable de datos entre los dispositivos de la red y el servidor DisneyPlus.
 
 ### Modelo OSI:
 
-* Descripción: El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
+* **Descripción:** El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
 
 ## Pruebas y Validación
 
-* Pruebas Realizadas: Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
+* **Pruebas Realizadas:** Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
 
-* Resultados de las Pruebas: Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
+* **Resultados de las Pruebas:** Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
 
-* Solución de Problemas: Descripción de cualquier problema encontrado y cómo se resolvió.
+* **Solución de Problemas:** Descripción de cualquier problema encontrado y cómo se resolvió.
 
 ## Desafíos Encontrados
 
@@ -100,9 +100,9 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ## Colaboración y Trabajo en Equipo
 
-* Roles y Responsabilidades: Descripción de los roles de cada miembro del equipo.
+* **Roles y Responsabilidades:** Descripción de los roles de cada miembro del equipo.
 
-* Actas de Reuniones: Resumen de las reuniones del equipo, incluyendo decisiones clave.
+* **Actas de Reuniones:** Resumen de las reuniones del equipo, incluyendo decisiones clave.
 
 ## Conclusiones
 
