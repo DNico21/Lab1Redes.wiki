@@ -58,9 +58,9 @@ Una red SOHO (Small Office/Home Office) es una red diseñada para entornos de tr
 
 ### Topología Estrella:
 
-* **Descripción:** Una red en estrella es una [red de computadoras](https://es.wikipedia.org/wiki/Red_de_computadoras) donde las estaciones están conectadas directamente a un punto central y todas las comunicaciones se hacen necesariamente a través de ese punto (conmutador, repetidor o concentrador).
+* **Descripción:** Una red en estrella es una red de computadoras donde las estaciones están conectadas directamente a un punto central y todas las comunicaciones se hacen necesariamente a través de ese punto (conmutador, repetidor o concentrador).
 
-* **Ventajas:** 
+**Ventajas:** 
 - La topología estrella es relativamente sencilla de instalar y configurar, ya que cada dispositivo solo necesita un cable que lo conecte al dispositivo central.
 - Dado que todo el tráfico de la red pasa a través del dispositivo central, es más fácil monitorear el rendimiento de la red y gestionar el tráfico. Esto permite identificar rápidamente problemas y optimizar la red según sea necesario.
 - Es fácil añadir nuevos dispositivos a la red sin interrumpir el funcionamiento de los demás nodos. Solo se necesita conectar el nuevo dispositivo al dispositivo central.
