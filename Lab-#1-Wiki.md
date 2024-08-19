@@ -6,11 +6,11 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 ## Elementos de la Red 
 ### PC (PC-PT):
 
- * **Función:** Dispositivo final que se conecta a la red y accede a Internet.
+ * **Función:** Computador al router inalámbrico para tener conexión a internet y a su vez al servidor.
 
- * **Conexión:** Cableada al enrutador inalámbrico.
+ * **Conexión:** El computador esta conectado por medio de cable ethernet al enrutador inalámbrico para tener acceso a internet.
 
- * **Configuración:** Asignación automática de IP mediante DHCP.
+ * **Configuración:** La asignación de las ips al computador son estáticas y no por DHCP, esto lo hicimos para tener un mejor manejo de las mismas y evitar errores que evitaran la conexión del PC al servidor.
 
 ### Enrutador Inalámbrico (WRT300N):
 
@@ -28,7 +28,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ### Cloud-PT (Nube de Internet):
 
-* **Función:** Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
+* **Función:** Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo a otro lado del mundo, representando así una red estilo WAN.
 
 ### Servidor (Server-PT):
 
