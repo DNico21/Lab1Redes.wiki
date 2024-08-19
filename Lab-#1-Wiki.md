@@ -44,6 +44,12 @@ Descripción: La LAN conecta los dispositivos de la familia Pérez dentro del ho
 
 Protocolo: TCP/IP, DHCP para la asignación de IP.
 
+LAN y WLAN: Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
+
+WAN: Explicación de la Red de Área Amplia y su relevancia para la solución.
+
+Redes SOHO (Small Office/Home Office): Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
+
 Red de Área Amplia (WAN):
 
 Descripción: La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
@@ -80,11 +86,23 @@ Modelo OSI:
 
 Descripción: El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
 
+## Pruebas y Validación
+
+Pruebas Realizadas: Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
+Resultados de las Pruebas: Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
+Solución de Problemas: Descripción de cualquier problema encontrado y cómo se resolvió.
+
 ## Desafíos Encontrados
 
 Descripción de cualquier problema técnico o de configuración que enfrentaron durante el desarrollo de la red.
 
 Soluciones implementadas para superar estos desafíos.
+
+## Colaboración y Trabajo en Equipo
+
+Roles y Responsabilidades: Descripción de los roles de cada miembro del equipo.
+
+Actas de Reuniones: Resumen de las reuniones del equipo, incluyendo decisiones clave.
 
 ## Conclusiones
 
@@ -94,9 +112,13 @@ Comentarios sobre la estabilidad y seguridad de la red.
 
 ## Referencias
 
-Documentación utilizada para el desarrollo de la solución (material de clase, tutoriales de Cisco Packet Tracer, etc.).
+"Computer Networking: A Top-Down Approach" de James F. Kurose y Keith W. Ross – Excelente referencia para comprender los principios de las redes.
+"Cisco Networking All-in-One For Dummies" de Edward Tetz – Guía completa para configuraciones en CISCO.
+Recursos en Línea:
 
-Enlaces a sitios web relevantes para la configuración de la red.
+Cisco Networking Academy – Cursos y materiales educativos gratuitos sobre redes.
+RFC 1180: TCP/IP Tutorial – Guía fundamental sobre TCP/IP.
+CISCO Packet Tracer Official Guide – Documentación oficial sobre el uso de Packet Tracer.
 
 ## Anexos
 
