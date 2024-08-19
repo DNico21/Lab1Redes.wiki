@@ -16,7 +16,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * **Función:** Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
 
-* **Configuración:** DHCP habilitado para distribuir direcciones IP automáticamente.
+* **Configuración:** DHCP habilitado para distribuir direcciones IP automáticamente y el DNS.
 
 * **Protocolo utilizado:** TCP/IP.
 
@@ -44,13 +44,13 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * **Protocolo:** TCP/IP, DHCP para la asignación de IP.
 
-* **LAN y WLAN:** La red LAN en nuestra red es un simple diseño SOHO que tiene un router inalámbrico, un computador conectado por cable ethernet y un portátil conectado inalámbricamente, este es un diseño simple que asemeja muchas redes LAN domesticas en cualquier casa. La red WAN como tal ya incluye el servidor y como este por medio de internet puede llegar a dar los servicios de la pagina de Disney plus a cualquier casa, creando así esta red cliente-servidor.
+* **LAN y WLAN:** La red LAN en nuestra red es un simple diseño SOHO que tiene un router inalámbrico, un computador conectado por cable ethernet y un portátil conectado inalámbricamente, este es un diseño simple que asemeja muchas redes LAN domesticas en cualquier casa. La red WAN como tal ya incluye el servidor y como este por medio de internet puede llegar a dar los servicios de la pagina de Disney plus a cualquier casa, creando así esta red cliente-servidor.(¿Qué Es una Red de Área Extendida (WAN)? - Explicación Sobre las Redes de Área Extendida - AWS, s. f.)
 
-* **WAN:** Explicación de la Red de Área Amplia y su relevancia para la solución.
+* **WAN:** Una red de área amplia (WAN) es la tecnología que conecta entre sí a las oficinas, los centros de datos, las aplicaciones en la nube y el almacenamiento en la nube. Se denomina red de área amplia porque se extiende más allá de un solo edificio o un gran recinto para incluir múltiples ubicaciones repartidas a lo largo de una zona geográfica concreta, o incluso del mundo.  A diferencia de una red LAN (Local Area Network), que se limita a un área geográfica pequeña, como una oficina o un hogar, las redes WAN están diseñadas para conectar múltiples redes LAN y otros tipos de redes, permitiendo la comunicación y el intercambio de datos a larga distancia.
 
-* **Redes SOHO (Small Office/Home Office):** Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
+* **Redes SOHO (Small Office/Home Office):**
+Una red SOHO (Small Office/Home Office) es una red diseñada para entornos de trabajo pequeños, como oficinas pequeñas o para uso en el hogar. Estas redes están orientadas a ofrecer conectividad y servicios básicos a un número limitado de dispositivos y usuarios, combinando simplicidad con funcionalidad. En este caso, esta pequeña red será la casa del señor Pérez y los dispositivos dentro de esta
 
-### Red de Área Amplia (WAN):
 
 * **Descripción:** La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
 
@@ -58,23 +58,27 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ### Topología Estrella:
 
-* **Descripción:** La red doméstica sigue una topología de estrella, donde todos los dispositivos se conectan al enrutador como punto central.
+* **Descripción:** Una red en estrella es una [red de computadoras](https://es.wikipedia.org/wiki/Red_de_computadoras) donde las estaciones están conectadas directamente a un punto central y todas las comunicaciones se hacen necesariamente a través de ese punto (conmutador, repetidor o concentrador).
 
-* **Ventajas:** Fácil de implementar, permite una comunicación eficiente y evita la saturación de la red.
+* **Ventajas:** 
+- La topología estrella es relativamente sencilla de instalar y configurar, ya que cada dispositivo solo necesita un cable que lo conecte al dispositivo central.
+- Dado que todo el tráfico de la red pasa a través del dispositivo central, es más fácil monitorear el rendimiento de la red y gestionar el tráfico. Esto permite identificar rápidamente problemas y optimizar la red según sea necesario.
+- Es fácil añadir nuevos dispositivos a la red sin interrumpir el funcionamiento de los demás nodos. Solo se necesita conectar el nuevo dispositivo al dispositivo central.
+- En redes donde se utiliza un switch como dispositivo central, el rendimiento de la red puede ser muy eficiente, ya que el switch puede manejar el tráfico de manera inteligente, enviando datos solo al nodo de destino.
 
 ## Arquitecturas y Servicios
 
 ### Arquitectura Cliente-Servidor:
 
-* **Descripción:** La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido.
+* **Descripción:** La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido. Se conecta un end-device a un wireless router, se conecta de forma inalámbrica o por cable. Luego, este wireless router se conecta a un cable modem que permite la conexión a la nube o en este caso el internet. Finalmente, esta nube se conecta al servidor que da los servicios de la página.
 
 ### Servicio DNS:
 
-* **Descripción:** El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web.
+* **Descripción:** El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web. Esto se hace en el servidor, se colocó el nombre www.disneyplus.com con una dirección 209.165.200.225 apuntando hacia la Ip del servidor.
 
 ### Servicio DHCP:
 
-* **Descripción:** El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática.
+* **Descripción:** El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática. En este caso, el servicio DHCP se realizó en el Wireless Router, gracias a esto, las computadoras reciben una IPv4 address autómatica, junto a una Subnet Mask y un DNS server.
 
 ## Protocolos y Modelos
 
@@ -88,15 +92,16 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ## Pruebas y Validación
 
-* **Pruebas Realizadas:** Para rectificar que nuestros equipos de la red de la casa Pérez pueda conectarse con el servidor web de disney plus usamos la función "Desktop" y "web browsing" de cisco para ingresar al url de la pagina, esta pagina era muy simple y solo tenia una palabra que decía "Bienvenido" si al ingresar a la pagina aparecía esta palabra habríamos logrado la conexión exitosa entre el cliente y el servidor.
+* **Pruebas Realizadas:** Para rectificar que nuestros equipos de la red de la casa Pérez pueda conectarse con el servidor web de disney plus usamos la función "Desktop" y "web browsing" de cisco para ingresar al url de la pagina. Las pruebas realizadas fueron ping 209.165.200.225 (ping hasta el servidor) y ping 192.168.1.1 (ping hasta el wireless router). Finalmente, ingresamos al web browser lo que nos llevó a la página que se tiene en el servidor dando una conexón exitosa entre el cliente y el servidor.
+
 
 * **Resultados de las Pruebas:** Después de hacer las pruebas en ambos equipos obtuvimos resultados exitosos, se pudo lograr la conexión con la pagina de Disney plus tanto en el pc como en la laptop.
 
-* **Solución de Problemas:** Los principales problemas que tuvimos fue mas que todo la configuración de ips estáticas en el servidor y como estas afectaban las de los equipos.
+
 
 ## Desafíos Encontrados
 
-"Descripción de cualquier problema técnico o de configuración que enfrentaron durante el desarrollo de la red. Soluciones implementadas para superar estos desafíos."
+Los principales problemas que tuvimos fue mas que todo la configuración de ips estáticas en el servidor y cómo estas afectaban las de los equipos. Además de problemas de conexión con el servidor con problemas como "Host Name Unresolved"
 
 ## Colaboración y Trabajo en Equipo
 
@@ -113,6 +118,8 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 * "Computer Networking: A Top-Down Approach" de James F. Kurose y Keith W. Ross – Excelente referencia para comprender los principios de las redes.
 
 * "Cisco Networking All-in-One For Dummies" de Edward Tetz – Guía completa para configuraciones en CISCO.
+
+* "¿Qué es una red de área extendida (WAN)? - Explicación sobre las redes de área extendida - AWS. (s. f.). Amazon Web Services, Inc. https://aws.amazon.com/es/what-is/wan/"
 
 * Recursos en Línea:
 
