@@ -88,11 +88,11 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ## Pruebas y Validación
 
-* **Pruebas Realizadas:** Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
+* **Pruebas Realizadas:** Para rectificar que nuestros equipos de la red de la casa Pérez pueda conectarse con el servidor web de disney plus usamos la función "Desktop" y "web browsing" de cisco para ingresar al url de la pagina, esta pagina era muy simple y solo tenia una palabra que decía "Bienvenido" si al ingresar a la pagina aparecía esta palabra habríamos logrado la conexión exitosa entre el cliente y el servidor.
 
-* **Resultados de las Pruebas:** Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
+* **Resultados de las Pruebas:** Después de hacer las pruebas en ambos equipos obtuvimos resultados exitosos, se pudo lograr la conexión con la pagina de Disney plus tanto en el pc como en la laptop.
 
-* **Solución de Problemas:** Descripción de cualquier problema encontrado y cómo se resolvió.
+* **Solución de Problemas:** Los principales problemas que tuvimos fue mas que todo la configuración de ips estáticas en el servidor y como estas afectaban las de los equipos.
 
 ## Desafíos Encontrados
 
