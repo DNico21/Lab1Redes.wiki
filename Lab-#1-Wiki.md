@@ -12,7 +12,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
  * Configuración: Asignación automática de IP mediante DHCP.
 
-**Enrutador Inalámbrico (WRT300N):**
+### Enrutador Inalámbrico (WRT300N):
 
 * Función: Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
 
@@ -20,7 +20,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * Protocolo utilizado: TCP/IP.
 
-**Módem por Cable (Cable-Modem-PT):**
+### Módem por Cable (Cable-Modem-PT):
 
 * Función: Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).******
 
@@ -30,7 +30,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * Función: Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo.
 
-**Servidor (Server-PT):**
+### Servidor (Server-PT):
 
 * Función: Simula un servidor web que aloja DisneyPlus.
 
@@ -38,92 +38,94 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 ## Tipos de Redes
 
-Red de Área Local (LAN):
+### Red de Área Local (LAN):
 
-Descripción: La LAN conecta los dispositivos de la familia Pérez dentro del hogar, utilizando tanto conexiones cableadas como inalámbricas.
+* Descripción: La LAN conecta los dispositivos de la familia Pérez dentro del hogar, utilizando tanto conexiones cableadas como inalámbricas.
 
-Protocolo: TCP/IP, DHCP para la asignación de IP.
+* Protocolo: TCP/IP, DHCP para la asignación de IP.
 
-LAN y WLAN: Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
+* LAN y WLAN: Descripción y comparación de LAN y WLAN, y su aplicación en el proyecto.
 
-WAN: Explicación de la Red de Área Amplia y su relevancia para la solución.
+* WAN: Explicación de la Red de Área Amplia y su relevancia para la solución.
 
-Redes SOHO (Small Office/Home Office): Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
+* Redes SOHO (Small Office/Home Office): Explicación del concepto de SOHO y cómo se implementa en el hogar de Fernando Pérez.
 
-Red de Área Amplia (WAN):
+### Red de Área Amplia (WAN):
 
-Descripción: La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
+* Descripción: La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
 
 ## Topología de Red
 
-Topología Estrella:
+### Topología Estrella:
 
-Descripción: La red doméstica sigue una topología de estrella, donde todos los dispositivos se conectan al enrutador como punto central.
+* Descripción: La red doméstica sigue una topología de estrella, donde todos los dispositivos se conectan al enrutador como punto central.
 
-Ventajas: Fácil de implementar, permite una comunicación eficiente y evita la saturación de la red.
+* Ventajas: Fácil de implementar, permite una comunicación eficiente y evita la saturación de la red.
 
 ## Arquitecturas y Servicios
 
-Arquitectura Cliente-Servidor:
+### Arquitectura Cliente-Servidor:
 
-Descripción: La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido.
+* Descripción: La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido.
 
-Servicio DNS:
+### Servicio DNS:
 
-Descripción: El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web.
+* Descripción: El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web.
 
-Servicio DHCP:
+### Servicio DHCP:
 
-Descripción: El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática.
+* Descripción: El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática.
 
 ## Protocolos y Modelos
 
-Protocolo TCP/IP:
+### Protocolo TCP/IP:
 
-Descripción: El protocolo TCP/IP se utiliza para garantizar la transmisión fiable de datos entre los dispositivos de la red y el servidor DisneyPlus.
+* Descripción: El protocolo TCP/IP se utiliza para garantizar la transmisión fiable de datos entre los dispositivos de la red y el servidor DisneyPlus.
 
-Modelo OSI:
+### Modelo OSI:
 
-Descripción: El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
+* Descripción: El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
 
 ## Pruebas y Validación
 
-Pruebas Realizadas: Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
-Resultados de las Pruebas: Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
-Solución de Problemas: Descripción de cualquier problema encontrado y cómo se resolvió.
+* Pruebas Realizadas: Descripción de las pruebas realizadas para asegurar la funcionalidad de la red.
+
+* Resultados de las Pruebas: Resultados obtenidos, incluyendo capturas de pantalla de Packet Tracer.
+
+* Solución de Problemas: Descripción de cualquier problema encontrado y cómo se resolvió.
 
 ## Desafíos Encontrados
 
-Descripción de cualquier problema técnico o de configuración que enfrentaron durante el desarrollo de la red.
-
-Soluciones implementadas para superar estos desafíos.
+"Descripción de cualquier problema técnico o de configuración que enfrentaron durante el desarrollo de la red. Soluciones implementadas para superar estos desafíos."
 
 ## Colaboración y Trabajo en Equipo
 
-Roles y Responsabilidades: Descripción de los roles de cada miembro del equipo.
+* Roles y Responsabilidades: Descripción de los roles de cada miembro del equipo.
 
-Actas de Reuniones: Resumen de las reuniones del equipo, incluyendo decisiones clave.
+* Actas de Reuniones: Resumen de las reuniones del equipo, incluyendo decisiones clave.
 
 ## Conclusiones
 
-Resumen de cómo la solución desarrollada cumple con los requisitos del desafío.
-
-Comentarios sobre la estabilidad y seguridad de la red.
+"Resumen de cómo la solución desarrollada cumple con los requisitos del desafío. Comentarios sobre la estabilidad y seguridad de la red."
 
 ## Referencias
 
-"Computer Networking: A Top-Down Approach" de James F. Kurose y Keith W. Ross – Excelente referencia para comprender los principios de las redes.
-"Cisco Networking All-in-One For Dummies" de Edward Tetz – Guía completa para configuraciones en CISCO.
-Recursos en Línea:
+* "Computer Networking: A Top-Down Approach" de James F. Kurose y Keith W. Ross – Excelente referencia para comprender los principios de las redes.
 
-Cisco Networking Academy – Cursos y materiales educativos gratuitos sobre redes.
-RFC 1180: TCP/IP Tutorial – Guía fundamental sobre TCP/IP.
-CISCO Packet Tracer Official Guide – Documentación oficial sobre el uso de Packet Tracer.
+* "Cisco Networking All-in-One For Dummies" de Edward Tetz – Guía completa para configuraciones en CISCO.
+
+* Recursos en Línea:
+
+* Cisco Networking Academy – Cursos y materiales educativos gratuitos sobre redes.
+
+* RFC 1180: TCP/IP Tutorial – Guía fundamental sobre TCP/IP.
+
+* CISCO Packet Tracer Official Guide – Documentación oficial sobre el uso de Packet Tracer.
 
 ## Anexos
 
-Capturas de pantalla de la simulación en Cisco Packet Tracer.
+* Capturas de pantalla de la simulación en Cisco Packet Tracer.
 
-Enlaces al repositorio de Bitbucket o Github.
+* Enlaces al repositorio de Bitbucket o Github.
 
-Video de presentación de la solución.
+* Video de presentación de la solución.
