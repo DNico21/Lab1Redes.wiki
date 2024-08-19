@@ -24,7 +24,7 @@ Describe el escenario y el objetivo principal de tu solución. Puedes incluir al
 
 * **Función:** Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).******
 
-* **Conexión:** Conectado al enrutador y a la nube de Internet.******
+* **Conexión:** Conectado al enrutador y a la nube de Internet.
 
 ### Cloud-PT (Nube de Internet):
 
