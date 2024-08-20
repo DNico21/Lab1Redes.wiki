@@ -1,7 +1,6 @@
 ## Introducción
-Describe el escenario y el objetivo principal de tu solución. Puedes incluir algo como:
 
-"Este proyecto busca proporcionar una solución de red que permita a la familia Pérez navegar en disneyplus.com utilizando sus dispositivos personales, conectados a una red configurada en Cisco Packet Tracer."
+Este proyecto ha permitido crear y documentar una red doméstica eficiente para la familia Pérez, usando Cisco Packet Tracer. A través de una arquitectura cliente-servidor y una topología en estrella, se ha logrado una conexión estable y segura entre los dispositivos de la familia y el servidor que hospeda DisneyPlus. Los protocolos y servicios implementados, como TCP/IP, DHCP, y DNS, han sido fundamentales para garantizar la accesibilidad al contenido en línea. Este ejercicio ha sido clave para consolidar los conocimientos teóricos y prácticos en configuración y gestión de redes.
 
 ## Elementos de la Red 
 ### PC (PC-PT):
@@ -111,7 +110,13 @@ Los principales problemas que tuvimos fue mas que todo la configuración de ips 
 
 ## Conclusiones
 
-"Resumen de cómo la solución desarrollada cumple con los requisitos del desafío. Comentarios sobre la estabilidad y seguridad de la red."
+El desarrollo de esta red doméstica para la familia Pérez, utilizando Cisco Packet Tracer, nos permitió aplicar de manera práctica los conceptos de redes que hemos aprendido en clase. Desde la configuración de los dispositivos y la implementación de una arquitectura cliente-servidor, hasta la configuración de servicios críticos como DHCP y DNS, cada paso del proyecto fue esencial para garantizar la conectividad y el correcto acceso al servicio de DisneyPlus.
+
+Uno de los aspectos más destacados fue la capacidad de integrar múltiples elementos de red de manera cohesiva, asegurando una comunicación fluida entre los dispositivos finales y el servidor. A través de pruebas exhaustivas y validación de la red, logramos confirmar que la solución implementada no solo cumplía con los requisitos del desafío, sino que también era estable y eficiente.
+
+Los desafíos encontrados, especialmente relacionados con la configuración de IPs estáticas y la resolución de nombres de host, nos brindaron una valiosa oportunidad para profundizar en la resolución de problemas de red y afinar nuestras habilidades técnicas.
+
+En conclusión, este proyecto no solo cumplió con los objetivos establecidos, sino que también reforzó nuestra comprensión de las redes de área local (LAN) y de área amplia (WAN), así como la importancia de una planificación y configuración adecuada para garantizar un rendimiento óptimo de la red. La experiencia adquirida será invaluable para futuros proyectos en el campo de las redes informáticas.
 
 ## Referencias
 
