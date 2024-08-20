@@ -11,6 +11,13 @@ Este proyecto ha permitido crear y documentar una red doméstica eficiente para 
 
  * **Configuración:** La asignación de las ips al computador se hicieron por DHCP.
 
+###Laptop (Laptop-PT):
+* **Función:** Dispositivo portátil que se conecta al enrutador inalámbrico para acceder a internet y al servidor.
+
+* **Conexión:** La laptop está conectada al enrutador inalámbrico mediante Wi-Fi para acceder a internet.
+
+* **Configuración:** La asignación de las IPs a la laptop se realizó por DHCP.
+
 ### Enrutador Inalámbrico (WRT300N):
 
 * **Función:** Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
