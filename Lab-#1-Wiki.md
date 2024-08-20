@@ -1,3 +1,7 @@
+## Integrantes grupo 2
+* Deivid Nicolas Urrea Lara
+* David Esteban Diaz Vargas
+* Samuel Acero Garcia
 ## Introducción
 
 Este proyecto ha permitido crear y documentar una red doméstica eficiente para la familia Pérez, usando Cisco Packet Tracer. A través de una arquitectura cliente-servidor y una topología en estrella, se ha logrado una conexión estable y segura entre los dispositivos de la familia y el servidor que hospeda DisneyPlus. Los protocolos y servicios implementados, como TCP/IP, DHCP, y DNS, han sido fundamentales para garantizar la accesibilidad al contenido en línea. Este ejercicio ha sido clave para consolidar los conocimientos teóricos y prácticos en configuración y gestión de redes.
